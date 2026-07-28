@@ -1,0 +1,6 @@
+{
+  "name": "PakSaudi Connect",
+  "description": "Saudi Arabia to Pakistan video calling web application with user accounts, OTP verification, friend referral links, and Jitsi video calls.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
